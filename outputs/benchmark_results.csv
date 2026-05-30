@@ -1,0 +1,5 @@
+facet_count,build_time_ms,retrieval_time_ms,retrieval_p99_ms,index_size_kb,memory_delta_mb,queries_averaged,top_k
+399,0.165,1.3461,1.641,601.71,0.72,50,15
+1000,0.56,1.4166,2.0319,1507.9,1.47,50,15
+5000,2.835,1.5637,1.9198,7539.15,7.33,50,15
+10000,6.059,2.1824,2.7026,15078.21,14.74,50,15

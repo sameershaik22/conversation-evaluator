@@ -1,0 +1,24 @@
+# ── Core ML / NLP ────────────────────────────────────────────────────────
+torch>=2.1.0
+transformers>=4.40.0
+accelerate>=0.28.0
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0
+
+# ── Data ─────────────────────────────────────────────────────────────────
+pandas>=2.2.0
+numpy>=1.26.0
+
+# ── Schema validation ─────────────────────────────────────────────────────
+pydantic>=2.6.0
+
+# ── UI ───────────────────────────────────────────────────────────────────
+streamlit>=1.33.0
+plotly>=5.20.0
+
+# ── Optional: 4-bit quantization (GPU only) ───────────────────────────────
+# bitsandbytes>=0.43.0   # Uncomment if running on CUDA GPU
+
+# ── Utilities ────────────────────────────────────────────────────────────
+tqdm>=4.66.0
+huggingface_hub>=0.22.0
